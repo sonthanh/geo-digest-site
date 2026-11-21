@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geo Digest — Week 2026-W47 (Nov 16–22, 2026)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<style>
+/* ── masthead ─────────────────────────────────────────────────────────────
+   Borrows the page's own tokens; introduces no new colour. Sticky, thin, and
+   the first thing print throws away. */
+.mast{position:sticky;top:0;z-index:50;background:var(--card);
+  border-bottom:1px solid var(--rule);font-family:var(--sans)}
+.mast-in{max-width:var(--col,44rem);margin:0 auto;padding:.55rem 1.25rem;display:flex;
+  align-items:center;gap:.75rem;flex-wrap:nowrap}
+.mast-name{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;
+  color:var(--ink);text-decoration:none;white-space:nowrap}
+.mast-name:hover{color:var(--accent)}
+.mast-spacer{flex:1 1 auto}
+.mast-nav{display:flex;align-items:center;gap:.3rem}
+.mast-step{display:inline-flex;align-items:center;justify-content:center;width:1.7rem;
+  height:1.7rem;border:1px solid var(--rule);border-radius:4px;background:var(--ground);
+  color:var(--ink);text-decoration:none;font-size:.85rem;line-height:1}
+.mast-step:hover{border-color:var(--accent);color:var(--accent)}
+.mast-step[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.mast-pick{font-family:var(--mono);font-size:.78rem;padding:.28rem 1.5rem .28rem .5rem;
+  border:1px solid var(--rule);border-radius:4px;background:var(--ground);color:var(--ink);
+  max-width:9rem;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),
+    linear-gradient(135deg,currentColor 50%,transparent 50%);
+  background-position:calc(100% - 13px) 52%,calc(100% - 8px) 52%;
+  background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.mast-pick:focus-visible,.mast-q:focus-visible,.mast-step:focus-visible,
+.mast-name:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mast-search{position:relative;flex:0 1 15rem;min-width:6rem}
+.mast-q{width:100%;font-family:var(--sans);font-size:.8rem;padding:.3rem .6rem;
+  border:1px solid var(--rule);border-radius:4px;background:var(--ground);color:var(--ink)}
+.mast-q::placeholder{color:var(--muted)}
+
+/* results panel */
+.mast-res{position:absolute;top:calc(100% + .4rem);right:0;width:min(30rem,88vw);
+  max-height:min(30rem,70vh);overflow-y:auto;background:var(--card);
+  border:1px solid var(--rule);border-radius:6px;
+  box-shadow:0 10px 30px rgba(0,0,0,.14)}
+:root:not([data-theme="light"]) .mast-res{box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.mast-hit{display:block;padding:.6rem .8rem;text-decoration:none;color:var(--ink);
+  border-bottom:1px solid var(--rule)}
+.mast-hit:last-child{border-bottom:0}
+.mast-hit:hover,.mast-hit.on{background:var(--ground)}
+.mast-hit .where{font-family:var(--mono);font-size:.68rem;color:var(--accent);
+  display:block;margin-bottom:.15rem}
+.mast-hit .snip{font-family:var(--serif);font-size:.85rem;line-height:1.5;color:var(--muted);
+  display:block}
+.mast-hit mark{background:color-mix(in srgb,var(--accent) 22%,transparent);color:inherit;
+  border-radius:2px;padding:0 1px}
+.mast-none{padding:.8rem;font-size:.82rem;color:var(--muted)}
+
+@media(max-width:34rem){
+  .mast-in{gap:.45rem;padding:.5rem .7rem}
+  .mast-name{font-size:.62rem;letter-spacing:.12em}
+  .mast-pick{max-width:5.2rem;font-size:.72rem}
+  .mast-search{flex:1 1 6rem}
+}
+/* A sticky bar hides whatever a #anchor jumps to, so every link target keeps a gutter
+   the height of the bar plus a little air. Without this, following a search result lands
+   the reader on a heading tucked under the masthead. */
+h2[id],h3[id]{scroll-margin-top:3.6rem}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media print{.mast{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="mast" style="--col:40rem"><div class="mast-in"><a class="mast-name" href="../">Geo Digest</a><span class="mast-spacer"></span><nav class="mast-nav" aria-label="Issues"><a class="mast-step" href="../2026-W46/" rel="prev" title="Older: 2026-W46" aria-label="Older issue, 2026-W46">‹</a><select class="mast-pick" id="wkpick" aria-label="Jump to an issue"><option value="2026-W47" selected title="Trump, Xi and Putin declare peace in China, and the next day Russian missiles hit Poland.">W47</option><option value="2026-W46" title="America, weak at home and short of money, meets the leaders of China and Russia to settle the world, and Europe is not invited.">W46</option><option value="2026-W45" title="Voters take Congress from Trump, and he turns the power he keeps outward.">W45</option><option value="2026-W44" title="America puts its wars and tariffs on hold until its 3 November vote, and the countries that depend on it start making their own deals.">W44</option><option value="2026-W43" title="America steps back from guarding the world, and the places it no longer guards now pay their own, higher price.">W43</option><option value="2026-W42" title="America traded its protection of allies for cheaper diesel, and cheap drones are closing the sea lanes that protection used to keep open.">W42</option><option value="2026-W41" title="America is handing the Iran war it cannot finish to Saudi Arabia, Turkey and Pakistan, and paying for cheaper fuel with its allies' trust.">W41</option><option value="2026-W40" title="Nobody can win the Iran war in the open, so it moved into spies, distant blockades and the price of diesel and money.">W40</option><option value="2026-W39" title="The Iran war now costs both sides more than it gains, so this week both started looking for a way out.">W39</option><option value="2026-W38" title="America can no longer protect its allies for free, so it started charging them, and its allies spent the week quietly arranging their own protection.">W38</option><option value="2026-W37" title="Everyone can now close a sea route and nobody can open one, so protection stopped being a promise and became a timetable.">W37</option><option value="2026-W36" title="America told the world to obey and the world did not.">W36</option><option value="2026-W35" title="America can no longer make other countries do what it wants without their agreement.">W35</option><option value="2026-W34" title="America can no longer build the weapons its security guarantees depend on, so it is reaching for tariffs and sanctions instead.">W34</option><option value="2026-W33" title="The guarantee did not run out this week — it changed hands, and every hand that took it attached a price.">W33</option><option value="2026-W32" title="The American guarantee did not break this week — it ran out.">W32</option><option value="2026-W31" title="Money has a price.">W31</option><option value="2026-W30" title="A war nobody can win still has to be paid for, and this week the invoices went out.">W30</option><option value="2026-W28" title="Power is a stock, not a mood — and stocks can be counted.">W28</option><option value="2026-W26" title="A guarantee is worth whatever the guarantor will spend to honour it, and this week the United States published its number.">W26</option><option value="2026-W25" title="A war ended and a price got quoted.">W25</option><option value="2026-W24" title="The world's narrow passages changed owner this week — not by conquest, but because the power that used to guarantee they stay open started negotiating for them instead.">W24</option></select><span class="mast-step" aria-disabled="true" aria-hidden="true">›</span></nav><div class="mast-search"><input class="mast-q" id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the archive…" aria-label="Search the archive" role="combobox" aria-expanded="false" aria-controls="res"><div class="mast-res" id="res" role="listbox" hidden></div></div></div></header>
+<style>
+:root{
+  --ground:#f7f7f5;--card:#fff;--ink:#16181a;--muted:#5e6670;--rule:#dcdfe3;
+  --accent:#2f5d8c;--warn:#b0501d;--rule-strong:#16181a;
+  --serif:Georgia,"Iowan Old Style",Palatino,serif;
+  --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media(prefers-color-scheme:dark){:root{--ground:#101214;--card:#191c1f;--ink:#e6e8ea;
+  --muted:#949ba4;--rule:#282c31;--accent:#7fa8d4;--warn:#dd8b52;--rule-strong:#e6e8ea}}
+:root[data-theme="dark"]{--ground:#101214;--card:#191c1f;--ink:#e6e8ea;--muted:#949ba4;
+  --rule:#282c31;--accent:#7fa8d4;--warn:#dd8b52;--rule-strong:#e6e8ea}
+:root[data-theme="light"]{--ground:#f7f7f5;--card:#fff;--ink:#16181a;--muted:#5e6670;
+  --rule:#dcdfe3;--accent:#2f5d8c;--warn:#b0501d;--rule-strong:#16181a}
+
+*{box-sizing:border-box}
+html{font-size:118%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--serif);
+  line-height:1.7;-webkit-font-smoothing:antialiased}
+/* Prose keeps a reading measure — past roughly 70 characters the eye loses its place on the
+   return sweep, which is why newspapers set columns and not full-width slabs. But the WIDE
+   things should not be trapped in it: the causal chain is ~1996px and was being crammed into
+   a 640px box with a scrollbar, which is the worst of both. So the page is a grid with a
+   narrow text track and a wider one either side, and only the things that benefit break out.
+   Reader, 2026-09-13: "why not responsive to use all possible width and adapt on screen". */
+.page{
+  display:grid;
+  grid-template-columns:
+    [full-start] minmax(1.25rem,1fr)
+    [wide-start] minmax(0,11rem)
+    [text-start] min(calc(100% - 2.5rem),40rem) [text-end]
+    minmax(0,11rem) [wide-end]
+    minmax(1.25rem,1fr) [full-end];
+  padding:3rem 0 5rem;
+  row-gap:0;
+}
+/* min(40rem,100%) resolved its 100% against the whole container and ignored the gutters, so
+   every row sat exactly one gutter too wide and the page scrolled sideways on a phone.
+   minmax(0,40rem) lets the track shrink instead. */
+/* The wrappers are structural, not visual, so their children join the grid directly.
+   display:contents promotes those children to grid items, but a child combinator still
+   matches the DOM and not the grid — so they must be placed explicitly, or they auto-flow
+   into whatever column is free, which put the Vietnam heading in the right-hand gutter. */
+section.opening,section.lad{display:contents}
+.page > *,section.opening > *,section.lad > *{grid-column:text}
+/* everything that is genuinely wide, and nothing else */
+/* Specificity matters here: "section.opening > *" is (0,1,1) and beats a bare class, so the
+   breakout rules are scoped through .page to outrank it. Without this the chart silently
+   snapped back to the text column and the whole point was lost. */
+.page .scroll,.page .fork,.page .trend{grid-column:wide}
+/* The chain carries a 1996px floor so its node text stays legible; anything narrower is a
+   scrollbar. Give it every pixel the window has rather than a column. */
+.page .chainblock{grid-column:full}
+.page .chainblock .chart{padding:1.1rem 1.25rem}
+/* Below the breakpoint there is no room for a wide track, and a starved grid gave the text
+   column 114px on a phone. Drop back to the plain centred column that worked before — the
+   grid is an enhancement for screens that can actually use it, not the base case. */
+@media(max-width:56rem){
+  .page{display:block;max-width:40rem;margin:0 auto;padding:3rem 1.25rem 5rem}
+  section.opening,section.lad{display:block}
+  .page > *,section.opening > *,section.lad > *,
+  .page .scroll,.page .fork,.page .trend,.page .chainblock{grid-column:auto}
+}
+.kicker{font-family:var(--sans);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:.7rem}
+h1{font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.15;margin:0 0 1.1rem;font-weight:600;
+  letter-spacing:-.02em;text-wrap:balance}
+.sub{font-size:1.18rem;color:var(--muted);margin:0 0 1rem;line-height:1.6}
+h2{font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+  margin:3.5rem 0 1.2rem;padding-top:.6rem;border-top:2px solid var(--rule-strong);font-weight:700}
+h3{font-size:1.25rem;margin:2.5rem 0 .6rem;font-weight:600}
+p{margin:0 0 1.1rem}
+ul{margin:0 0 1.1rem;padding-left:1.15rem}
+li{margin-bottom:.55rem}
+a{color:var(--accent)}
+
+/* The opening carried the same body size as a footnote while the ladders below it read at
+   1.08rem with numbers and boxes, so the reader met the hardest prose in the smallest type.
+   Match the ladder's reading size — this is the part that has to land first. */
+.opening p,.opening li{font-size:1.08rem;line-height:1.6}
+.opening .rulebox{font-size:1.08rem}
+
+.ladder{counter-reset:s;margin:0 0 1.5rem;padding:0;list-style:none}
+.ladder li{counter-increment:s;position:relative;padding:0 0 1.4rem 3rem;
+  border-left:2px solid var(--rule);margin-bottom:0}
+.ladder li:last-child{border-left-color:transparent;padding-bottom:0}
+.ladder li::before{content:counter(s);position:absolute;left:-.85rem;top:0;
+  width:1.65rem;height:1.65rem;border-radius:50%;background:var(--accent);color:#fff;
+  font-family:var(--mono);font-size:.8rem;display:flex;align-items:center;justify-content:center;
+  font-weight:600}
+.ladder .what{display:block;font-size:1.08rem;line-height:1.5;margin-bottom:.25rem}
+.ladder .why{display:block;font-size:.98rem;color:var(--muted)}
+.ladder .why b{font-family:var(--sans);font-size:.62rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin-right:.4rem}
+.ladder li.end .what{color:var(--warn);font-weight:600}
+.ladder li.end::before{background:var(--warn)}
+
+/* The staircase that opens the week. Questions carry the sans (they are signposts, not
+   prose); answers stay in the serif at reading size, indented behind a rule so the eye
+   can run down the questions alone and stop where it wants. The last answer is the one
+   that reaches the reader, so it takes the warn colour the ladders' last step uses. */
+.stair{margin:0 0 1.6rem;padding:0;list-style:none}
+.stair li{margin:0 0 .1rem;padding:0}
+.stair .q{font-family:var(--sans);font-weight:700;font-size:.97rem;line-height:1.45;
+  display:block;color:var(--ink);margin-bottom:.2rem;text-wrap:balance}
+.stair .a{display:block;font-size:1.05rem;line-height:1.6;color:var(--muted);
+  padding:0 0 1rem 1.1rem;border-left:2px solid var(--rule);margin-left:.15rem}
+.stair li:last-child .a{border-left-color:var(--warn);color:var(--ink)}
+.stair .a strong{color:var(--ink)}
+
+/* The hinge as a fork: one question, two arms, read in a single movement. Two columns
+   rather than an SVG so it stacks on a phone and prints without a landscape sheet. */
+.fork{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:0 0 1.5rem}
+.fork .arm{background:var(--card);border:1px solid var(--rule);border-radius:5px;
+  padding:.9rem 1.05rem;font-size:1rem;line-height:1.55}
+.fork .arm b{font-family:var(--sans);font-size:.62rem;letter-spacing:.13em;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;font-weight:700}
+.fork .holds{border-top:3px solid var(--accent)}
+.fork .holds b{color:var(--accent)}
+.fork .rev{border-top:3px solid var(--warn)}
+.fork .rev b{color:var(--warn)}
+@media(max-width:30rem){.fork{grid-template-columns:1fr}}
+
+/* "Now you try" — the only part of the page that asks the reader to do something. The
+   report exists to teach the chain of reasoning, not to hand over conclusions; without a
+   place to practise, a beginner learns this week and not the method. Marked out from the
+   explanatory boxes deliberately: a different border, and the questions carry the sans
+   so they read as prompts rather than prose. */
+.turn{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--good,#1b6b57);
+  border-radius:0 5px 5px 0;padding:1rem 1.2rem;margin:0 0 1.5rem;font-size:1rem}
+.turn p:last-child{margin-bottom:0}
+.turn ol{margin:.5rem 0 1rem;padding-left:1.2rem}
+.turn ol li{font-family:var(--sans);font-size:.95rem;line-height:1.5;margin-bottom:.45rem}
+.turn strong{color:var(--ink)}
+:root{--good:#1b6b57}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--good:#4fb89a}}
+:root[data-theme="dark"]{--good:#4fb89a}
+
+.rulebox{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);
+  border-radius:0 5px 5px 0;padding:1rem 1.2rem;margin:0 0 1.5rem;font-size:1rem}
+.rulebox b{font-family:var(--sans);font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.4rem;font-weight:700}
+.miss{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--warn);
+  border-radius:0 5px 5px 0;padding:1rem 1.2rem;margin:0 0 1.5rem;font-size:1rem}
+.miss b{font-family:var(--sans);font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--warn);display:block;margin-bottom:.4rem;font-weight:700}
+.miss p:last-child,.rulebox p:last-child{margin-bottom:0}
+
+.chart{overflow-x:auto;background:var(--card);border:1px solid var(--rule);border-radius:5px;
+  padding:1.1rem;margin:0 0 1.2rem}
+.chart svg{display:block;margin:0 auto;width:100%;height:auto}
+.chart .edge{fill:none;stroke:var(--muted);stroke-width:1.2;opacity:.7}
+.chart .arrow{fill:var(--muted);opacity:.7}
+.chart .node rect{fill:var(--ground);stroke:var(--rule)}
+.chart .node text{font-family:var(--sans);font-size:13px;fill:var(--ink)}
+.chart .node.terminal rect{fill:color-mix(in srgb,var(--accent) 16%,var(--ground));
+  stroke:var(--accent);stroke-width:1.5}
+.bands{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:.4rem;
+  font-family:var(--sans);font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--muted);font-weight:700}
+
+.short{background:var(--card);border:1px solid var(--rule);border-radius:5px;
+  padding:1rem 1.2rem;margin-bottom:.7rem}
+.short p:last-child{margin-bottom:0}
+table{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:.92rem;margin-bottom:1.2rem}
+th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:700;white-space:nowrap}
+.scroll{overflow-x:auto}
+
+button.term{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;
+  border-bottom:1px dashed var(--accent);text-underline-offset:2px}
+button.term:hover{color:var(--accent)}
+button.term:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.term[aria-expanded="true"]{color:var(--accent);border-bottom-style:solid}
+button.term::after{content:"?";font-family:var(--sans);font-size:.6em;vertical-align:super;
+  color:var(--accent);margin-left:1px;font-weight:700}
+.termdef{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);
+  border-radius:0 4px 4px 0;padding:.8rem 1rem;margin:.6rem 0 1.1rem;font-size:.95rem;line-height:1.6}
+.termdef b{font-family:var(--sans);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.3rem;font-weight:700}
+
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+  font-family:var(--sans);font-size:.75rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ── print / PDF ──────────────────────────────────────────────────────────
+   The page is also delivered as a PDF, because the weekly run is headless and
+   headless sessions have no Artifact tool — so paper, not a URL, is what the
+   reader actually gets. Three things break when this page meets a printer:
+
+   1. The causal chain is an SVG ~1680px wide inside a scrolling box. On screen
+      you scroll it; on paper the right-hand side — where the chain LANDS, on
+      VN and CH — is simply guillotined. That is the one section the digest
+      exists for, so print releases the min-width and lets the viewBox scale.
+   2. A reader whose OS is in dark mode would otherwise get a PDF with a near
+      black background, so print pins the light palette regardless.
+   3. Glossary terms are click-to-expand buttons. A button cannot be clicked on
+      paper, so print drops the "?" affordance and prints the definitions once,
+      as a list at the end. */
+.printgloss{display:none}
+@page{size:A4;margin:12mm 12mm 13mm}
+/* The chain is ~2.5x wider than it is tall, so a portrait column is the wrong paper for it:
+   fitted to a 182mm column it rendered 29mm tall with node text at ~4.6px. A named landscape
+   page gives it the long axis it was drawn on — same diagram, ~2x the scale. */
+@page chain{size:A4 landscape;margin:12mm}
+@media print{
+  :root,:root[data-theme="dark"]{--ground:#fff;--card:#fff;--ink:#16181a;--muted:#4a5058;
+    --rule:#c9ced4;--accent:#2f5d8c;--up:#1b6b57;--down:#b0501d;--warn:#8a6d1f}
+  /* Print density. This was 81.25%/1.45 — 13px — chosen to defend the page budget, and the
+     reader's verdict on the printed W33 was that the whole report was hard to read, the
+     ladders included. Legibility is the constraint that outranks length: a report nobody can
+     read at 6 pages is worth less than one they can at 8. 14px/1.55 body serif at A4. */
+  html{font-size:87.5%}
+  body{background:#fff;line-height:1.55}
+  h1{font-size:1.9rem;margin-bottom:.5rem}
+  h2{margin:1.5rem 0 .7rem;padding-top:.4rem}
+  h3{margin:1rem 0 .5rem}
+  p{margin:0 0 .6rem}
+  .sub{margin-bottom:1rem}
+  .ladder li{padding-bottom:.8rem}
+  .rulebox,.miss,.short{padding:.7rem .9rem;margin-bottom:.9rem}
+  th,td{padding:.35rem .5rem}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* Left padding is NOT decoration: ladder step badges are absolutely positioned at
+     left:-.85rem, so with zero padding the numbered circles are sliced in half by the
+     paper's edge. Keep a gutter wide enough to hold them. */
+  .page{display:block;max-width:none;padding:0 0 0 1.1rem}
+  section.opening,section.lad{display:block}
+  .chainblock,.chart,.scroll,.fork,.trend{grid-column:auto}
+  /* fit the chain to the paper instead of cropping it */
+  .chart{overflow:visible;padding:.6rem}
+  .chart svg{min-width:0!important;width:100%;height:auto}
+  /* The chain takes the landscape sheet declared above, alone. The break-before/after pair is
+     what actually moves it there: a named page only applies to the pages a box lands on, so
+     without the breaks the preceding prose would be dragged onto landscape with it. */
+  .chainblock{page:chain;break-before:page;break-after:page;break-inside:avoid}
+  .chainblock .chart{border:0;padding:0}
+  .chainblock h2{margin-top:0}
+  .chainblock .bands{font-size:.8rem}
+  .scroll{overflow:visible}
+  table{font-size:.8rem}
+  /* A row that splits across a page leaves its tail alone under a repeated header —
+     "case to pre-position for." stranded at the top of page 15, W32. */
+  tr{break-inside:avoid}
+  /* Keep a unit of argument together — but only units that FIT on a page. An
+     11-step country ladder is taller than A4, so telling the whole <ol> not to
+     break just pushes it whole and leaves the previous page two-thirds empty.
+     The atom worth protecting is one step and its "because", not the ladder. */
+  /* A question stranded at the foot of a page with its answer overleaf is the one break
+     that makes the staircase unreadable. */
+  .stair li{break-inside:avoid}
+  .stair .a{padding-bottom:.6rem}
+  .fork{break-inside:avoid}
+  .turn{break-inside:avoid}
+  .tr,.short,.miss,.rulebox,.card{break-inside:avoid}
+  .ladder li{break-inside:avoid}
+  h1,h2,h3{break-after:avoid}
+  a{color:var(--accent);text-decoration:none}
+  button.term{border-bottom:0;color:inherit;cursor:auto}
+  button.term::after{content:""}
+  .termdef{display:none}
+  /* Flows after the footer rather than claiming a page of its own — a forced break put a
+     half-empty glossary on p7 and broke the 6-page budget by itself. */
+  .printgloss{display:block;break-inside:avoid}
+  .printgloss h2{margin-top:1.2rem}
+  .printgloss dt{font-family:var(--sans);font-size:.72rem;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--accent);font-weight:700;margin-top:.9rem}
+  .printgloss dd{margin:.15rem 0 0;font-size:.92rem;line-height:1.55}
+}
+</style>
+
+<div class="page">
+  <div class="kicker">Geo Digest &middot; 2026-W47 &middot; Nov 16–22, 2026</div>
+  <h1>Trump, Xi and Putin declare peace in China, and the next day Russian missiles hit Poland.</h1>
+  <p class="sub">Nothing signed changed anyone's reason to fight, so the wars continue. Ukraine hits the Crimea Bridge, Iran attacks oil ships, and Washington tightens chip sales.</p>
+
+  <section class="opening"><h2 id="first-the-rule-that-never-changes">First, the rule that never changes</h2><div class="rulebox"><b>The rule</b><p>Q: When does a war stop?</p>
+<p>A: When fighting costs a side more than it can gain. A handshake changes neither.</p>
+<p>Think of it like this. Two neighbours fight over a fence. A famous guest visits, they smile for a photo, and he leaves. The fence is still in the same place, so the fight continues.</p>
+<p>This week the guest was the summit in Shenzhen, and the fences are Ukraine, the Gulf and the chip trade.</p></div><h2 id="the-whole-week-as-one-picture">The whole week as one picture</h2><ol class="stair"><li><span class="q">Trump, Xi and Putin met in China and announced a "declaration of peace". Why did the fighting get worse the same week?</span><span class="a">Because the declaration changed nobody's costs. Nothing signed says who gives up land, ships or weapons, or by when. Each leader returned home with a photograph and the same reasons to fight.</span></li><li><span class="q">So where did it get worse?</span><span class="a">In Europe first. Ukraine destroyed part of the bridge that links Russia to Crimea, the peninsula Russia took in 2014. The day after the summit, two Russian cruise missiles struck Poland, a member of NATO, the Western alliance whose members promise to defend each other.</span></li><li><span class="q">And in the Gulf, where much of the world's oil comes from?</span><span class="a">Oil ships are under attack in two places. Iran hits more ships near Hormuz, the narrow exit of the Gulf. Houthi rebels in Yemen retook the strait at the Red Sea's southern end. The International Energy Agency warns that energy will not return to its state before the war.</span></li><li><span class="q">Did Washington use the summit to make a trade deal with China instead?</span><span class="a">No, it did the opposite. Days after Nvidia's chief resigned over an alleged Chinese spy, Washington tightened the rules on selling chips abroad and threatened American firms that build AI data centres in other countries.</span></li><li><span class="q">What reaches Vietnam and Switzerland?</span><span class="a">Vietnam loses chips, because suppliers stopped shipments of Nvidia servers to Southeast Asia. It is also suspected as a route for Chinese goods. Switzerland learns that its weapons reach both sides of the Ukraine war, a week before it votes on more arms sales.</span></li><li><span class="q">What can change the answer?</span><span class="a">A paper with names and dates: a ceasefire line in Ukraine, or tankers leaving the Gulf freely five days in a row. It also matters whether NATO answers the missiles in Poland with more than words.</span></li></ol><p><strong>The weakest link, and what the chain shows.</strong> The arrow from the summit to the missiles in Poland is the weak one. It depends on timing only, and no source says that Moscow struck because the summit protected it. The test is whether more Russian strikes hit NATO land in the next two weeks without an allied answer. The chain shows one thing. A meeting that changes no one's costs leaves each power with the one tool it controls alone, and each tool affects Vietnam or Switzerland.</p><div class="chainblock"><h2 id="the-same-week-as-a-map">The same week, as a map</h2><div class="bands"><div>What drives it</div><div>How it travels</div><div>Where it lands</div></div><div class="chart"><svg viewBox="0 0 1101 556" style="min-width:1101px" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Causal chain: SUMMIT to RIVAL, SPY to CHIPS, RIVAL to CHIPS, CHIPS to SEA, SPY to STOCKS, SUMMIT to POLAND, SUMMIT to EUROPE, KERCH to SWISSTECH, IRAN to OIL, HOUTHI to OIL, ROUTE to VNEXP, SEA to VNEXP, OIL to VNEXP, SWISSTECH to CHEXP, POLAND to CHEXP, EUROPE to CHEXP"><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" class="arrow"/></marker></defs><path d="M129.0,80.5 C179.5,80.5 179.5,50.5 230.0,50.5" class="edge" marker-end="url(#ar)"/><path d="M171.0,159.5 C318.5,159.5 318.5,216.0 466.0,216.0" class="edge" marker-end="url(#ar)"/><path d="M400.0,50.5 C433.0,50.5 433.0,216.0 466.0,216.0" class="edge" marker-end="url(#ar)"/><path d="M643.0,216.0 C669.0,216.0 669.0,278.0 695.0,278.0" class="edge" marker-end="url(#ar)"/><path d="M171.0,159.5 C200.5,159.5 200.5,152.0 230.0,152.0" class="edge" marker-end="url(#ar)"/><path d="M129.0,80.5 C179.5,80.5 179.5,238.5 230.0,238.5" class="edge" marker-end="url(#ar)"/><path d="M129.0,80.5 C179.5,80.5 179.5,317.5 230.0,317.5" class="edge" marker-end="url(#ar)"/><path d="M171.0,374.0 C200.5,374.0 200.5,404.0 230.0,404.0" class="edge" marker-end="url(#ar)"/><path d="M129.0,231.0 C179.5,231.0 179.5,505.5 230.0,505.5" class="edge" marker-end="url(#ar)"/><path d="M122.0,302.5 C176.0,302.5 176.0,505.5 230.0,505.5" class="edge" marker-end="url(#ar)"/><path d="M178.0,468.0 C551.0,468.0 551.0,278.0 924.0,278.0" class="edge" marker-end="url(#ar)"/><path d="M872.0,278.0 C898.0,278.0 898.0,278.0 924.0,278.0" class="edge" marker-end="url(#ar)"/><path d="M393.0,505.5 C658.5,505.5 658.5,278.0 924.0,278.0" class="edge" marker-end="url(#ar)"/><path d="M393.0,404.0 C429.5,404.0 429.5,325.0 466.0,325.0" class="edge" marker-end="url(#ar)"/><path d="M400.0,238.5 C433.0,238.5 433.0,325.0 466.0,325.0" class="edge" marker-end="url(#ar)"/><path d="M414.0,317.5 C440.0,317.5 440.0,325.0 466.0,325.0" class="edge" marker-end="url(#ar)"/><g class="node"><rect x="0.0" y="41.5" width="129.0" height="78.0" rx="3"/><text x="64.5" y="60.5" text-anchor="middle"><tspan x="64.5" dy="0">Shenzhen summit</tspan><tspan x="64.5" dy="15">'declaration of</tspan><tspan x="64.5" dy="15">peace', nothing</tspan><tspan x="64.5" dy="15">binding</tspan></text></g><g class="node"><rect x="0.0" y="135.5" width="171.0" height="48.0" rx="3"/><text x="85.5" y="154.5" text-anchor="middle"><tspan x="85.5" dy="0">Nvidia spy affair</tspan><tspan x="85.5" dy="15">chips traced to China</tspan></text></g><g class="node"><rect x="0.0" y="199.5" width="129.0" height="63.0" rx="3"/><text x="64.5" y="218.5" text-anchor="middle"><tspan x="64.5" dy="0">Iran war</tspan><tspan x="64.5" dy="15">more strikes on</tspan><tspan x="64.5" dy="15">tankers</tspan></text></g><g class="node"><rect x="0.0" y="278.5" width="122.0" height="48.0" rx="3"/><text x="61.0" y="297.5" text-anchor="middle"><tspan x="61.0" dy="0">Houthis retake</tspan><tspan x="61.0" dy="15">Bab al-Mandab</tspan></text></g><g class="node"><rect x="236.0" y="4.0" width="164.0" height="93.0" rx="3"/><text x="318.0" y="23.0" text-anchor="middle"><tspan x="318.0" dy="0">THE FIGHT ABOUT</tspan><tspan x="318.0" dy="15">TECHNOLOGY CONTINUES</tspan><tspan x="318.0" dy="15">AFTER THE SUMMIT</tspan><tspan x="318.0" dy="15">Lowy: 'surpasses</tspan><tspan x="318.0" dy="15">summitry'</tspan></text></g><g class="node"><rect x="472.0" y="177.0" width="171.0" height="78.0" rx="3"/><text x="557.5" y="196.0" text-anchor="middle"><tspan x="557.5" dy="0">NEW US CHIP RULES, 19</tspan><tspan x="557.5" dy="15">NOV</tspan><tspan x="557.5" dy="15">threat to tax data</tspan><tspan x="557.5" dy="15">centres abroad</tspan></text></g><g class="node"><rect x="701.0" y="254.0" width="171.0" height="48.0" rx="3"/><text x="786.5" y="273.0" text-anchor="middle"><tspan x="786.5" dy="0">NVIDIA SERVERS HALTED</tspan><tspan x="786.5" dy="15">to Southeast Asia</tspan></text></g><g class="node terminal"><rect x="236.0" y="113.0" width="171.0" height="78.0" rx="3"/><text x="321.5" y="132.0" text-anchor="middle"><tspan x="321.5" dy="0">US SHARES FALL</tspan><tspan x="321.5" dy="15">market regulator</tspan><tspan x="321.5" dy="15">investigates Nvidia's</tspan><tspan x="321.5" dy="15">accounts</tspan></text></g><g class="node"><rect x="236.0" y="207.0" width="164.0" height="63.0" rx="3"/><text x="318.0" y="226.0" text-anchor="middle"><tspan x="318.0" dy="0">RUSSIAN MISSILES HIT</tspan><tspan x="318.0" dy="15">POLAND</tspan><tspan x="318.0" dy="15">the day after</tspan></text></g><g class="node"><rect x="236.0" y="286.0" width="178.0" height="63.0" rx="3"/><text x="325.0" y="305.0" text-anchor="middle"><tspan x="325.0" dy="0">EUROPE MEETS IN BERLIN</tspan><tspan x="325.0" dy="15">ready to talk to</tspan><tspan x="325.0" dy="15">Russia itself</tspan></text></g><g class="node"><rect x="0.0" y="342.5" width="171.0" height="63.0" rx="3"/><text x="85.5" y="361.5" text-anchor="middle"><tspan x="85.5" dy="0">Ukraine destroys part</tspan><tspan x="85.5" dy="15">of</tspan><tspan x="85.5" dy="15">the Crimea Bridge</tspan></text></g><g class="node"><rect x="236.0" y="365.0" width="157.0" height="78.0" rx="3"/><text x="314.5" y="384.0" text-anchor="middle"><tspan x="314.5" dy="0">SWISS TECHNOLOGY IN</tspan><tspan x="314.5" dy="15">THE STRIKE</tspan><tspan x="314.5" dy="15">Swiss shells also</tspan><tspan x="314.5" dy="15">reach Russia</tspan></text></g><g class="node"><rect x="236.0" y="459.0" width="157.0" height="93.0" rx="3"/><text x="314.5" y="478.0" text-anchor="middle"><tspan x="314.5" dy="0">LESS OIL THROUGH</tspan><tspan x="314.5" dy="15">HORMUZ</tspan><tspan x="314.5" dy="15">energy agency: no</tspan><tspan x="314.5" dy="15">return to the state</tspan><tspan x="314.5" dy="15">before the war</tspan></text></g><g class="node"><rect x="0.0" y="421.5" width="178.0" height="93.0" rx="3"/><text x="89.0" y="440.5" text-anchor="middle"><tspan x="89.0" dy="0">Zeihan: Vietnam the</tspan><tspan x="89.0" dy="15">biggest question</tspan><tspan x="89.0" dy="15">for Chinese goods sent</tspan><tspan x="89.0" dy="15">through third</tspan><tspan x="89.0" dy="15">countries</tspan></text></g><g class="node terminal"><rect x="930.0" y="231.5" width="171.0" height="93.0" rx="3"/><text x="1015.5" y="250.5" text-anchor="middle"><tspan x="1015.5" dy="0">WHERE IT HITS VIETNAM</tspan><tspan x="1015.5" dy="15">AI plans stop,</tspan><tspan x="1015.5" dy="15">suspicion as a route,</tspan><tspan x="1015.5" dy="15">new effort for</tspan><tspan x="1015.5" dy="15">technology investment</tspan></text></g><g class="node terminal"><rect x="472.0" y="271.0" width="164.0" height="108.0" rx="3"/><text x="554.0" y="290.0" text-anchor="middle"><tspan x="554.0" dy="0">WHERE IT HITS</tspan><tspan x="554.0" dy="15">SWITZERLAND</tspan><tspan x="554.0" dy="15">arms-export vote 29</tspan><tspan x="554.0" dy="15">Nov,</tspan><tspan x="554.0" dy="15">youth strike against</tspan><tspan x="554.0" dy="15">rearmament</tspan></text></g></svg></div></div></section>
+  <h2 id="now-step-by-step">Now, step by step</h2><section class="lad"><h3 id="vietnam">Vietnam</h3><div class="rulebox"><b>The mechanism</b><p><strong>Q: How does a country in the middle of a trade fight earn from it?</strong></p>
+<p><strong>A: It becomes the place where both sides can still do business.</strong></p>
+<p><strong>Q: And when the bigger side tightens its rules?</strong></p>
+<p><strong>A: The bigger side examines the middle place first. Only the goods that the middle place makes itself are safe.</strong></p>
+<p><strong>Think of it like this. Two shops on a street stop speaking. A stall between them passes goods from one to the other and gets rich. Then one shop hires a guard to watch the stall.</strong></p>
+<p><strong>This week the shops are America and China, the stall is Southeast Asia, and the guard is the new chip rules.</strong></p></div><ol class="ladder"><li><span class="what">Peter Zeihan reports that Mexico passed China as America's top trading partner. He says Chinese goods still reach America through third countries, "with Vietnam probably being the single biggest question there".</span><span class="why"><b>because</b>when America buys less from China directly, some Chinese goods enter through a neighbour instead. <a href="https://zeihan.com/viva-la-mexico/" rel="noopener">Peter Zeihan, Nov 16</a></span></li><li><span class="what">So Washington examines the routes, not only China. On 19 November it issued new chip rules, and suppliers of Nvidia servers stopped shipments to Southeast Asia.</span><span class="why"><b>because</b>a seller who cannot identify the final buyer stops sales to the whole region. <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs" rel="noopener">Nikkei Asia, Nov 20</a></span></li><li><span class="what">So why stop sales to a whole region, and why now? Last week's Nvidia case traced chips to China through firms in Singapore and Malaysia.</span><span class="why"><b>because</b>the new rules came days after that case. The sources in this brief report no official reason for the timing. <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs" rel="noopener">Nikkei Asia, Nov 20</a></span></li><li><span class="what">Which puts the region's plans for artificial intelligence at risk. The Diplomat asks whether the new rules will destroy Southeast Asia's ambitions in that field.</span><span class="why"><b>because</b>data centres need the newest chips. Without them, a region cannot build the computers that new industries use. <a href="https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/" rel="noopener">The Diplomat, Nov 19</a></span></li><li><span class="what">And Hanoi now asks foreign firms for something different. Nikkei reports that Vietnam seeks foreign investment for technology, not for jobs and factories.</span><span class="why"><b>because</b>a country that only assembles goods is easy to suspect as a route and easy to replace. That motive is reasoning. The sources give no government reason. <a href="https://asia.nikkei.com/business/technology/vietnam-shifts-fdi-focus-from-jobs-and-factories-to-technology2" rel="noopener">Nikkei Asia, Nov 20</a></span></li><li class="end"><span class="what">But technology needs trained people. East Asia Forum argues that Vietnam must invest in talent at home to withstand outside pressure.</span><span class="why"><b>because</b>a foreign firm brings machines. Local people must learn to operate and improve them, or the work leaves when the firm leaves. <a href="https://eastasiaforum.org/2026/11/18/vietnam-must-invest-in-talent-at-home-to-withstand-global-pressures/" rel="noopener">East Asia Forum, Nov 18</a></span></li></ol><div class="miss"><b>What most people miss</b>Calm between America and China is not automatically good news for Vietnam. Fulcrum argues that calmer relations between America and China change Southeast Asia's risks and do not remove them <a href="https://fulcrum.sg/article/commentaries/us-china-stabilisation-changes-southeast-asias-risks/" rel="noopener">Fulcrum, Nov 18</a>. Much of Vietnam's recent gain came from the distrust between the two powers. America taxed Chinese goods more than Vietnamese goods, and factories moved out of China. A real truce makes that difference smaller. That last link is reasoning, not a reported fact.</div></section><section class="lad"><h3 id="switzerland">Switzerland</h3><div class="rulebox"><b>The mechanism</b><p><strong>Q: Can a neutral country sell weapons?</strong></p>
+<p><strong>A: Only while it controls where they go.</strong></p>
+<p><strong>Q: And when it cannot?</strong></p>
+<p><strong>A: It loses its buyers, or it loses the trust that gives neutrality its value.</strong></p>
+<p><strong>Think of it like this. A locksmith sells to everyone in town and takes no side in its quarrels. Then his locks appear on both sides of a burglary. Now he must choose: sell less, or stop calling himself neutral.</strong></p>
+<p><strong>This week the burglary is the Ukraine war, and the locksmith is Switzerland.</strong></p></div><ol class="ladder"><li><span class="what">On 29 November Swiss voters decide whether to allow more arms exports. swissinfo calls the vote a "nail-biter", which means too close to predict.</span><span class="why"><b>because</b>the polls show no clear winner. <a href="https://www.swissinfo.ch/eng/swiss-face-nail-biter-vote-on-allowing-more-weapon-exports/92397966" rel="noopener">swissinfo, Nov 18</a></span></li><li><span class="what">So why loosen the law at all, and why now? Swiss law limits the resale of Swiss arms to countries at war, so Swiss arms makers lose buyers.</span><span class="why"><b>because</b>the vote asks whether that price is worth paying. The sources in this brief do not report why the vote comes now. <a href="https://www.swissinfo.ch/eng/swiss-face-nail-biter-vote-on-allowing-more-weapon-exports/92397966" rel="noopener">swissinfo, Nov 18</a></span></li><li><span class="what">But the limits already fail. swissinfo reports that Swiss munitions reach Russia "via backdoor routes".</span><span class="why"><b>because</b>a buyer can sell a shell again, and a neutral seller cannot see the last buyer. <a href="https://www.swissinfo.ch/eng/swiss-democracy/swiss-munitions-reaching-russia-via-backdoor-routes/92387300" rel="noopener">swissinfo, Nov 16</a></span></li><li><span class="what">And Swiss technology reached the other side too. NZZ reports that weapons technology from Switzerland was a success factor in Ukraine's attack on the Crimea Bridge.</span><span class="why"><b>because</b>parts and designs travel even when finished weapons do not. So a neutral country can supply both armies. <a href="https://www.nzz.ch/international/hinter-dem-angriff-auf-russlands-krim-bruecke-steckt-auch-waffentechnologie-aus-der-schweiz-ld.10066989" rel="noopener">NZZ, Nov 18</a></span></li><li><span class="what">So the vote on arms comes while the Swiss already argue about weapons in the streets. On 20 November thousands of young people joined a nationwide strike against military spending and budget cuts.</span><span class="why"><b>because</b>money for defence comes from the same budget as schools and pensions, and young voters see who pays. SRF reports few incidents. <a href="https://www.srf.ch/news/schweiz/schweizweiter-jugendstreik-jugend-demos-tausende-auf-der-strasse-wenige-zwischenfaelle" rel="noopener">SRF, Nov 20</a></span></li><li class="end"><span class="what">But the country does not lack money. The Federal Council, the seven-member government, gives a first estimate of slight growth in the third quarter. swissinfo says the strong economy surprised experts.</span><span class="why"><b>because</b>a country that still grows can pay for both weapons and pensions. So the fight is about choices. <a href="https://www.swissinfo.ch/eng/macroeconomics/the-strength-of-the-swiss-economy-has-taken-experts-by-surprise/92390600" rel="noopener">swissinfo, Nov 16</a></span></li></ol><div class="miss"><b>What most people miss</b>The country whose shells reach both armies is also where the world writes the rules for new weapons. In Geneva a UN conference on "killer robots", weapons that choose targets by themselves, ended with only a minimal agreement <a href="https://www.srf.ch/news/international/uno-konferenz-in-genf-regeln-fuer-killerroboter-gespraeche-enden-mit-minimalkonsens" rel="noopener">SRF, Nov 21</a>. The Swiss foreign ministry welcomed the new mandate as a step forward <a href="https://www.admin.ch/en/newnsb/cpYJGLEaQYIi" rel="noopener">Swiss Federal Council, Nov 21</a>. Switzerland earns its neutral role as the host of such talks. The Swiss arms that reach both armies make that role harder to defend.</div></section><section class="lad"><h3 id="united-states">United States</h3><div class="rulebox"><b>The mechanism</b><p><strong>Q: What does a president do when he loses Congress?</strong></p>
+<p><strong>A: He uses the powers that need no vote: orders at home, and trade and foreign policy abroad.</strong></p>
+<p><strong>Q: And who feels that first?</strong></p>
+<p><strong>A: Firms and countries that depend on American permission.</strong></p>
+<p><strong>Think of it like this. A company boss loses his board. He cannot pass a new budget, but he can still sign supplier contracts and decide who enters the building. So he uses those powers more.</strong></p>
+<p><strong>This week the boss is Trump, and the building is America's chip and computing trade.</strong></p></div><ol class="ladder"><li><span class="what">Democrats won a large victory in the midterm elections, the vote for Congress in the middle of a president's term. Peter Zeihan calls it "the biggest shift in a midterm vote, I think, in a century".</span><span class="why"><b>because</b>he argues that both parties lost their old base, so voters punished the party in power hard. <a href="https://zeihan.com/a-midterm-wave-ending-the-two-party-system/" rel="noopener">Peter Zeihan, Nov 19</a></span></li><li><span class="what">So the president's spending plans cannot pass Congress. War on the Rocks writes "RIP" for the $1.45 trillion defence budget request for 2027.</span><span class="why"><b>because</b>part of that money needed only Republican votes to pass. Without a majority, that path is closed. <a href="https://warontherocks.com/cogs-of-war/rip-to-the-1-45-trillion-fy2027-defense-budget/" rel="noopener">War on the Rocks, Nov 16</a></span></li><li><span class="what">Which moves the White House from laws to orders. Stephen Miller replaced Susie Wiles as chief of staff, and Zeihan says Trump will now rule "by executive order pretty much constantly".</span><span class="why"><b>because</b>a president who cannot pass laws signs orders, which need no vote. <a href="https://zeihan.com/stephen-miller-becomes-trumps-chief-of-staff/" rel="noopener">Peter Zeihan, Nov 17</a></span></li><li><span class="what">And the chip trade is where an order works immediately. After the new export rules of 19 November, Trump threatened to ban American firms from building AI data centres in other countries.</span><span class="why"><b>because</b>export permits need no vote in Congress. <a href="https://www.bbc.co.uk/news/articles/cmde1lw9y54ko" rel="noopener">BBC, Nov 20</a></span></li><li><span class="what">So why tighten the chip rules and not trade them for a deal, and why now? The Nvidia spy case gave a reason. George Friedman adds that Trump wants to end his term "gloriously", so he is "least likely to make embarrassing concessions" now.</span><span class="why"><b>because</b>a president keeps control of foreign policy after a bad midterm. "He's not like a prime minister who's going to fall". <a href="https://geopoliticalfutures.com/escalating-tech-disruptions-and-a-trump-xi-putin-summit-primer-podcast/" rel="noopener">Geopolitical Futures, Nov 18</a></span></li><li class="end"><span class="what">And the same Nvidia case reached the stock market. US shares fell, and the SEC, the market regulator, opened an investigation of Nvidia's accounts.</span><span class="why"><b>because</b>AI shares depend heavily on Nvidia, which also funds its own customers. Hồ Quốc Tuấn warns about "dòng tiền đang chạy lòng vòng và mù mờ" (circular, opaque cash flows). <a href="https://www.ft.com/content/9b28ed72-aac4-4291-9734-bf60b66645ab" rel="noopener">FT, Nov 20</a></span></li></ol><div class="miss"><b>What most people miss</b>The central bank will not help share prices. Minutes of the Federal Reserve's October meeting show that almost all officials expect further rate rises <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm" rel="noopener">Federal Reserve, Nov 18</a>. Prices still rise faster than the Fed wants. Lower rates to help share prices can make that worse.</div></section><section class="lad"><h3 id="china">China</h3><div class="rulebox"><b>The mechanism</b><p><strong>Q: Why does a country that sells to the world want wars to end?</strong></p>
+<p><strong>A: Because war makes its customers poorer and its fuel more expensive.</strong></p>
+<p><strong>Q: Then why does it not end them?</strong></p>
+<p><strong>A: Because a country that gives in loses status. So it hosts the talks and lets others pay.</strong></p>
+<p><strong>Think of it like this. A big shopkeeper hates the fights in his street, because nobody shops during a fight. So he invites the fighters to dinner, serves the best food and takes the photographs. He does not step between them.</strong></p>
+<p><strong>This week the shopkeeper is China, and the dinner was the summit in Shenzhen.</strong></p></div><ol class="ladder"><li><span class="what">Xi Jinping hosted the first three-way meeting with Trump and Putin. It took place at APEC in Shenzhen, a yearly meeting of 21 Pacific economies.</span><span class="why"><b>because</b>the host decides who comes, in what order, and who sits closest. NZZ notes that Xi greeted Trump with a hug, but ate breakfast with Putin first. <a href="https://www.nzz.ch/international/xi-empfaengt-trump-mit-einer-umarmung-am-flughafen-aber-mit-putin-hatte-er-bereits-gefruehstueckt-ld.10067430" rel="noopener">NZZ, Nov 18</a></span></li><li><span class="what">So why host it, and why now? George Friedman writes that "no nation is hurt as much by the Iran war and the oil shortages" as China.</span><span class="why"><b>because</b>China earns more than a fifth of its output from exports. War makes its customers poorer and its fuel more expensive. <a href="https://geopoliticalfutures.com/the-trump-putin-and-xi-summit/" rel="noopener">Geopolitical Futures, Nov 16</a></span></li><li><span class="what">And the one concrete promise of the meeting matched that need. The three leaders promised to raise energy supplies and lower nuclear risk.</span><span class="why"><b>because</b>more energy supply is the answer to the oil shortage that hurts China. <a href="https://asia.nikkei.com/politics/international-relations/apec/xi-trump-putin-promise-to-raise-energy-supplies-and-lower-nuclear-risk" rel="noopener">Nikkei Asia, Nov 19</a></span></li><li><span class="what">But the meeting ended no war. Le Temps says "China imposes its narrative" without resolving the wars in Ukraine and Iran.</span><span class="why"><b>because</b>a host who writes the final words gains status even when nothing is settled. <a href="https://www.letemps.ch/monde/asie-oceanie/sommet-trump-xi-poutine-a-shenzhen-la-chine-impose-son-recit-sans-resoudre-les-guerres-en-ukraine-et-en-iran" rel="noopener">Le Temps, Nov 19</a></span></li><li><span class="what">The meeting also did not settle the chip fight between China and America. Alibaba trained its next AI model on its own chips as US rules tightened.</span><span class="why"><b>because</b>a country that cannot buy a part learns to make it, and each new US rule makes that work more urgent. <a href="https://asia.nikkei.com/business/technology/alibaba-trains-next-gen-ai-model-on-own-chips-amid-tighter-us-curbs" rel="noopener">Nikkei Asia, Nov 19</a></span></li><li class="end"><span class="what">So China answers American controls with its own controls. The Lowy Institute reports that yttrium, a little-known rare earth metal, became Beijing's newest tool of pressure.</span><span class="why"><b>because</b>the side that controls a scarce material can slow the factories of the other side. Chip rules try to do the same to China. <a href="https://www.lowyinstitute.org/the-interpreter/the-yttrium-squeeze-how-a-little-known-rare-earth-became-china-s-latest-geopolitical-lever" rel="noopener">Lowy Institute, Nov 20</a></span></li></ol><div class="miss"><b>What most people miss</b>A neighbour that moves closer to Beijing loses money from other places. The Lowy Institute reports that Malaysia's China line caused a quiet freeze of investment from Taiwan <a href="https://www.lowyinstitute.org/the-interpreter/malaysia-taiwan-anwar-s-china-line-triggers-a-quiet-investment-freeze" rel="noopener">Lowy Institute, Nov 18</a>. China's influence in Southeast Asia is real, and so is the price.</div></section>
+  <h2 id="seen-from-their-own-capital">Seen from their own capital</h2>
+  <ul><li><strong>Moscow</strong> wants to be treated as a great power, and a seat beside Xi and Trump gives it that: BBC's Steve Rosenberg calls the talks "a coup for Putin" <a href="https://www.bbc.co.uk/news/articles/c9n70gd320mpo" rel="noopener">BBC, Nov 18</a>. Its army cannot defeat Ukraine, so it shows how far it can strike, as far as Poland.</li><li><strong>Kyiv</strong> cannot win if it only holds ground, so it strikes Russia's supply links and calls the bridge strikes a "fair response" <a href="https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo" rel="noopener">BBC, Nov 21</a>. It cannot depend on the satellites of a US company, so it used radio stations on aircraft and not Starlink <a href="https://www.nzz.ch/international/angriff-auf-krim-bruecke-ukraine-setzt-auf-fliegende-funktuerme-statt-starlink-ld.10068407" rel="noopener">NZZ, Nov 20</a>.</li><li><strong>Tehran</strong> cannot match the US Navy, so it hits what America protects: tankers, and neighbours that host US bases, such as Kuwait <a href="https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o" rel="noopener">BBC, Nov 18</a> and Bahrain <a href="https://www.bbc.co.uk/news/articles/cqn4e2py48kwo" rel="noopener">BBC, Nov 15</a>.</li><li><strong>Berlin and the European capitals</strong> had no seat in Shenzhen, so their leaders say Europe is ready to talk to Russia itself <a href="https://www.bbc.co.uk/news/articles/ckzd9nln5e6go" rel="noopener">BBC, Nov 20</a>. They cannot yet defend that seat without American weapons.</li></ul>
+  
+  <h2 id="what-most-people-miss">What most people miss</h2><div class="miss"><b>The part most people miss</b><p><strong>The Gulf war hurts Brazil, far away, more than India, next door.</strong> Peter Zeihan explains that every refinery is built for one kind of crude oil, and the wrong kind can cost it up to a tenth of its output <a href="https://zeihan.com/india-vs-brazil-crude-refining-outlook/" rel="noopener">Peter Zeihan, Nov 20</a>. India's refineries can use most Gulf oils. If any Gulf oil leaves the Gulf, India has enough to work with. Brazil's refineries depend on Russian Urals crude, which is disappearing from the market. The shortage appears in a Brazilian petrol station. It was caused by refinery chemistry and a war two oceans away. The same logic applies to any importer. The distance to the war is not important. The important question is whether your refineries can use the oil that still flows.</p></div>
+  <h2 id="so-what-would-change-the-answer">So what would change the answer</h2><p><strong>The one step: the summit changed nobody's reason to fight.</strong> The day after the three leaders declared peace, two Russian cruise missiles struck Poland, and Poland's government does not believe it was an accident.</p>
+<div class="scroll"><table><thead><tr><th>If you see this</th><th>Then expect</th></tr></thead><tbody><tr><td>A second Russian strike on NATO soil, answered only by statements</td><td>European defence spending rises faster, and Switzerland's arguments about arms exports and neutrality become harder.</td></tr><tr><td>Shipping data show loaded tankers leaving the Gulf five days in a row</td><td>The oil shortage becomes smaller, and fuel and power costs in Vietnam and Europe stop rising.</td></tr><tr><td>Nvidia server shipments to Southeast Asia start again with US permits</td><td>The chip rules are something Washington will trade, not a permanent ban, and Vietnam's AI plans can continue.</td></tr></tbody></table></div><div class="fork"><div class="arm holds"><b>If it holds</b>each power continues to use the one tool it controls alone. Russia attacks Ukraine and tests NATO, Iran attacks oil ships, and Washington tightens chip rules. Fuel stays expensive and chip rules spread.</div><div class="arm rev"><b>If it reverses</b>only two things count. The first is a signed text with a date, such as a ceasefire line in Ukraine or an end to Iran's nuclear programme. The second is tankers that leave the Gulf freely for five days in a row. Handshakes and declarations do not count.</div></div>
+  <h2 id="now-you-try">Now you try</h2><div class="turn"><p><strong>The move to copy this week.</strong> When leaders announce peace, ask: <strong>what does each side now lose by fighting that it did not lose before?</strong></p>
+<p><strong>Three questions to ask of any story next week:</strong></p>
+<p>1. What did this change in anyone's costs or gains, and not only in their words? 2. If the big deal fails, what can each side still do alone? 3. If I am right, what will I see? A number, a date or a shipment. Never a statement.</p>
+<p><strong>Now try it on one we have not answered.</strong> On 29 November Swiss voters decide whether to loosen the law on arms exports. The polls show no clear winner. Use the three questions on it. Will the change pass, and if it does, by more or less than two percentage points?</p>
+<p>Write your answer down before next Saturday. Next week's report gives the result. That is the only way to learn whether your reasoning was right or only comfortable.</p></div>
+  <h2 id="the-full-essays">The full essays</h2><ul><li>Guns Versus Butter</li><li>Spectacle in Shenzhen, Missiles in Poland</li><li>The Chip Curtain and the AI Leverage</li><li>Two Straits Closing</li></ul><p class="sub">Full text lives in the vault under <code>weekly/2026-W47/</code>.</p>
+
+  <footer>277 items from 31 sources (24 working). Full log: scan-log. <em>If any step in any ladder above does not follow from the one before it, say which number. A numbered chain can be checked. Prose cannot.</em> &middot; <a href="../">All weeks &rarr;</a></footer>
+  
+</div>
+
+<script>
+(function(){
+  var DEFS = {"Article 4":"NATO's \"let's talk about this\" button. Any member that feels threatened can call all the others into emergency consultation. It is deliberately low-cost — it commits nobody to fight, it just forces a formal conversation. That is why not using it is meaningful: if a country will not even ask for a meeting after being hit, it is telling you something about how much it expects the alliance to do.","Article 5":"NATO's \"an attack on one is an attack on all\" clause — the actual mutual-defence promise. Far heavier than Article 4, and invoked only once in NATO's history (after 9/11).","Transshipment":"Routing goods through a third country to disguise where they were really made — for example, Chinese goods shipped to Vietnam, relabelled, then exported to the US to dodge tariffs aimed at China. It matters because a transshipment finding is far worse than a tariff: a tariff is a price, but a transshipment ruling can invalidate a country's whole role as a manufacturing alternative.","Rate gap":"The difference between what two countries pay you for holding their money. If the US pays much more than Japan, money flows out of yen into dollars, and the yen falls. Most currency moves are just this gap widening or narrowing — you rarely need any other explanation.","Deleveraging":"Being forced to sell because you borrowed to buy. When prices fall or borrowing gets more expensive, lenders demand their money back, so you sell whatever you own — often good assets, at bad prices, all at once. It is why a problem in one corner of a market spreads to unrelated things.","The Fed put":"The market's assumption that if prices fall far enough, the US central bank will step in and cut rates to stop the fall. It is not a written promise — it is a habit investors have come to rely on. When people start doubting it, they take less risk, and prices fall further.","Petroline":"The Saudi pipeline that carries oil across the country to the Red Sea, so tankers can avoid the Strait of Hormuz entirely. It is the main backup route if the Gulf is blocked — which is exactly why threatening it removes the world's spare option.","Strait of Hormuz":"The narrow sea passage at the mouth of the Gulf that a large share of the world's traded oil ships through. Its importance is geographic, not political: there is no quick alternative route for most of that volume.","Arbitral Award":"The 2016 international tribunal ruling that rejected China's expansive South China Sea claims. China refuses to recognise it. Whether a country publicly backs the Award is a low-cost, highly visible test of how far it will go to displease Beijing.","Four No's":"Vietnam's standing defence policy: no military alliances, no siding with one country against another, no foreign bases, no using force in international relations. In practice it is a formula for staying useful to everyone and committed to no one.","China+1":"The strategy of keeping factories in China but adding a second country — often Vietnam — to reduce tariff and political risk. Vietnam's export boom largely rides on it, which is why anything that questions Vietnam's independence from China (see **Transshipment**) threatens more than a single tariff line.","Middle-income trap":"When a country gets moderately rich on cheap labour, then stalls — wages have risen too high to compete on cost, but skills and technology have not risen enough to compete on quality. Escaping it usually needs sustained education and research spending, which is slow and politically unrewarding.","Fiscal equalisation":"Switzerland's system where richer cantons transfer money to poorer ones. It is normally uncontroversial plumbing, so a rich canton openly fighting it is a signal that internal wealth-gap politics is heating up.","Neutrality initiative":"A Swiss popular vote proposal to write strict neutrality into the constitution — which would bind future governments rather than leaving neutrality a matter of policy. Launched from the political right, so left-wing groups backing it is a genuine change in its odds.","Current account surplus":"The amount by which a country sells more to the world than it buys, counting services and investment income too. A persistent large surplus in one country must show up as deficits in others — which is why it becomes a political problem, not just an accounting one.","Reserve currency":"A currency other countries hold as savings and use to settle trade — today mostly the dollar. It requires trust and openness above all, which is why a country can dominate trade and still not have one.","Internal order stages":"Ray Dalio's six-stage model of a country's internal life cycle, running from a new order through prosperity and excess to conflict and breakdown. The digest tracks each country's stage; Stage 5 means serious internal conflict, Stage 6 means it has broken.","PMI":"A monthly survey of purchasing managers, used as an early read on whether an economy is expanding or contracting. Above 50 means growth, below 50 means contraction. Its value is speed — it arrives long before official GDP figures.","FX intervention":"A government buying or selling its own currency to move the price. It can change the price for days, but it does not change the reason the currency was moving — so it buys time rather than fixing the cause.","ISR":"Intelligence, surveillance and reconnaissance — the business of finding targets and watching what the other side does. It matters because supplying ISR can decide a war's outcome without firing anything, and is far easier to deny.","Section 301":"A US trade law letting Washington impose tariffs unilaterally after finding another country's practices unfair. Its significance is procedural: it gives the executive a tariff route that does not need new legislation."};
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest ? ev.target.closest('button.term') : null;
+    if (!btn) return;
+    var key = btn.getAttribute('data-term');
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    var host = btn.closest('p,li,div,td') || btn.parentNode;
+    var existing = host.parentNode.querySelector('.termdef[data-for="' + key + '"]');
+    if (open) { btn.setAttribute('aria-expanded','false'); if (existing) existing.remove(); return; }
+    if (!DEFS[key]) return;
+    var box = document.createElement('div');
+    box.className = 'termdef'; box.setAttribute('data-for', key);
+    var b = document.createElement('b'); b.textContent = key;
+    var t = document.createElement('span'); t.textContent = DEFS[key];
+    box.appendChild(b); box.appendChild(t);
+    host.parentNode.insertBefore(box, host.nextSibling);
+    btn.setAttribute('aria-expanded','true');
+  });
+})();
+</script>
+<script data-root="../">
+(function(){
+  var root = document.currentScript.getAttribute('data-root') || './';
+  var q = document.getElementById('q'), res = document.getElementById('res');
+  var pick = document.getElementById('wkpick');
+  if (pick) pick.addEventListener('change', function(){
+    if (pick.value) location.href = root + pick.value + '/';
+    else location.href = root;
+  });
+  if (!q || !res) return;
+
+  var idx = null, loading = false, cur = -1, hits = [];
+
+  function load(){
+    if (idx || loading) return Promise.resolve();
+    loading = true;
+    return fetch(root + 'search-index.json')
+      .then(function(r){ return r.json(); })
+      .then(function(j){ idx = j; loading = false; })
+      .catch(function(){ loading = false; idx = []; });
+  }
+
+  function esc(s){ return s.replace(/[&<>"]/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function terms(s){
+    return s.toLowerCase().split(/[^a-z0-9à-ỹ]+/i).filter(function(t){ return t.length > 1; });
+  }
+
+  // Snippet centred on the first match, with every term marked. Cut on a word boundary so
+  // the excerpt does not start mid-syllable.
+  function snippet(text, ts){
+    var low = text.toLowerCase(), at = -1;
+    for (var i = 0; i < ts.length; i++){
+      var p = low.indexOf(ts[i]);
+      if (p !== -1 && (at === -1 || p < at)) at = p;
+    }
+    if (at === -1) at = 0;
+    var from = Math.max(0, at - 60), to = Math.min(text.length, from + 190);
+    if (from > 0){ var sp = text.indexOf(' ', from); if (sp !== -1 && sp < from + 20) from = sp + 1; }
+    var s = esc(text.slice(from, to));
+    ts.forEach(function(t){
+      s = s.replace(new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'),
+                    '<mark>$1</mark>');
+    });
+    return (from > 0 ? '…' : '') + s + (to < text.length ? '…' : '');
+  }
+
+  function search(str){
+    var ts = terms(str);
+    if (!ts.length || !idx) return [];
+    var out = [];
+    for (var i = 0; i < idx.length; i++){
+      var r = idx[i], hay = (r.t + ' ' + r.x).toLowerCase(), score = 0, all = true;
+      for (var j = 0; j < ts.length; j++){
+        var n = hay.split(ts[j]).length - 1;
+        if (!n) { all = false; break; }
+        // a hit in the heading, or in the week's own headline, outranks one in the body
+        score += n + (r.t.toLowerCase().indexOf(ts[j]) !== -1 ? 12 : 0) + (r.t === '' ? 6 : 0);
+      }
+      if (all) out.push({ r: r, s: score });
+    }
+    out.sort(function(a, b){ return b.s - a.s; });
+    return out.slice(0, 20).map(function(o){ return o.r; });
+  }
+
+  function render(str){
+    var ts = terms(str);
+    if (!hits.length){
+      res.innerHTML = '<div class="mast-none">Nothing matches “' + esc(str) + '”.</div>';
+      res.hidden = false; q.setAttribute('aria-expanded', 'true');
+      return;
+    }
+    res.innerHTML = hits.map(function(r, i){
+      var where = r.w + (r.t ? ' › ' + esc(r.t) : '');
+      return '<a class="mast-hit' + (i === cur ? ' on' : '') + '" role="option" ' +
+             'href="' + root + r.w + '/' + (r.a ? '#' + r.a : '') + '">' +
+             '<span class="where">' + where + '</span>' +
+             '<span class="snip">' + snippet(r.x, ts) + '</span></a>';
+    }).join('');
+    res.hidden = false; q.setAttribute('aria-expanded', 'true');
+  }
+
+  function close(){
+    res.hidden = true; q.setAttribute('aria-expanded', 'false'); cur = -1;
+  }
+
+  function run(){
+    var v = q.value.trim();
+    if (v.length < 2){ close(); return; }
+    load().then(function(){
+      cur = -1; hits = search(v); render(v);
+    });
+  }
+
+  var t;
+  q.addEventListener('input', function(){ clearTimeout(t); t = setTimeout(run, 120); });
+  q.addEventListener('focus', load);
+  q.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){ close(); q.blur(); return; }
+    if (res.hidden || !hits.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){
+      e.preventDefault();
+      cur += (e.key === 'ArrowDown' ? 1 : -1);
+      if (cur < 0) cur = hits.length - 1;
+      if (cur >= hits.length) cur = 0;
+      render(q.value.trim());
+      var on = res.querySelector('.on'); if (on) on.scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'Enter' && cur >= 0){
+      e.preventDefault();
+      var a = res.querySelectorAll('.mast-hit')[cur]; if (a) location.href = a.href;
+    }
+  });
+  document.addEventListener('click', function(e){
+    if (!res.hidden && !res.contains(e.target) && e.target !== q) close();
+  });
+  // "/" focuses search, the way every news archive does it.
+  document.addEventListener('keydown', function(e){
+    if (e.key === '/' && document.activeElement !== q &&
+        !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)){
+      e.preventDefault(); q.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>
